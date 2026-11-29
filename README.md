@@ -2,7 +2,7 @@
 
 Instance segmentation of vertebrae and surgical implants on lateral lumbar spine X-rays using YOLOv8-seg.
 
-This was developed in parallel with a U-Net model ([unet_training](https://github.com/boeun02/unet_training)) as an alternative approach. Based on a qualitative comparison of the predicted masks, the U-Net approach was selected and deployed.
+This was developed in parallel with a U-Net model ([Lumbar-XRay-Vertebra-Segmentation-UNet](https://github.com/boeun02/Lumbar-XRay-Vertebra-Segmentation-UNet)) as an alternative approach. Based on a qualitative comparison of the predicted masks, the U-Net approach was selected and deployed.
 
 Developed during a part-time AI developer role at a medical AI startup (Oct 2023 – Feb 2024).
 
@@ -60,7 +60,7 @@ python predict.py
 |---|---|
 | `dataset.yaml` | Dataset paths and the 19 class names |
 | `predict.py` | Inference script |
-| `욜로 코드.txt` | Setup notes (Korean): Colab setup, label conversion, training commands |
+| `docs/setup_notes.md` | Setup notes (Korean, original wording kept): Colab setup, label conversion, training commands |
 
 ## Limitations
 
@@ -72,5 +72,5 @@ python predict.py
 
 Python · Ultralytics YOLOv8 · PyTorch · labelme · labelme2yolo · Google Colab
 
-refer video
-: https://www.youtube.com/watch?v=DMRlOWfRBKU
+
+Reference video: https://www.youtube.com/watch?v=DMRlOWfRBKU
