@@ -4,7 +4,7 @@ Instance segmentation of vertebrae and surgical implants on lateral lumbar spine
 
 This was developed in parallel with a U-Net model ([Lumbar-XRay-Vertebra-Segmentation-UNet](https://github.com/boeun02/Lumbar-XRay-Vertebra-Segmentation-UNet)) as an alternative approach. Based on a qualitative comparison of the predicted masks, the U-Net approach was selected and deployed.
 
-Developed during a part-time AI developer role at a medical AI startup (Oct 2023 – Feb 2024).
+Developed during a part-time AI developer role at a medical AI startup (Oct 2023 – Jan 2024).
 
 > **Note:** Training images are not included because they are patient X-rays. Only code and setup notes are published.
 
